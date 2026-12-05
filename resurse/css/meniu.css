@@ -1,0 +1,150 @@
+header{
+    position:relative;
+}
+
+#ch-menu{
+    position:absolute;
+    opacity:0;
+    width:0;
+    height:0;
+}
+
+#hamburger{
+    display:none;
+}
+
+nav{
+    margin-top:0.8rem;
+}
+
+nav li{
+    position:relative;
+}
+
+nav li:has(> ul) > a::after{
+    content:" \25BE";
+}
+
+nav ul ul{
+    position:absolute;
+    top:100%;
+    left:0;
+    z-index:10;
+    min-width:13rem;
+    flex-direction:column;
+    flex-wrap:nowrap;
+    gap:0;
+    padding:0.4rem;
+    background:var(--espresso);
+    border:0.1rem solid var(--kraft);
+    border-radius:0.5rem;
+    box-shadow:0 0.3rem 0.8rem rgba(36, 25, 16, 0.5);
+    text-align:left;
+}
+
+nav li:hover > ul,
+nav li:focus-within > ul{
+    display:flex;
+}
+
+nav ul ul a:hover{
+    background:var(--caramel);
+}
+
+/* ecran mic: hamburger */
+@keyframes apare-bara{
+    0%{
+        opacity:0;
+        transform:translateX(-2rem) rotate(-20deg);
+        background:var(--caramel);
+    }
+    50%{
+        opacity:0.5;
+        transform:translateX(1rem) rotate(8deg);
+        background:var(--kraft);
+    }
+    100%{
+        opacity:1;
+        transform:translateX(0) rotate(0deg);
+        background:var(--spuma);
+    }
+}
+
+@media (max-width:600px){
+    #hamburger{
+        display:block;
+        position:relative;
+        width:3rem;
+        height:3rem;
+        margin:0.8rem auto 0 auto;
+        cursor:pointer;
+    }
+
+    #hamburger span{
+        position:absolute;
+        left:12%;
+        width:76%;
+        height:0.3rem;
+        background:var(--spuma);
+        border-radius:0.2rem;
+        animation:apare-bara 1.2s ease-out;
+        transition:transform 0.3s;
+    }
+
+    #hamburger span:nth-child(1){
+        top:22%;
+    }
+
+    #hamburger span:nth-child(2){
+        top:47%;
+    }
+
+    #hamburger span:nth-child(3){
+        top:72%;
+    }
+
+    #ch-menu:checked + #hamburger span:nth-child(1){
+        transform:translateY(0.75rem) rotate(45deg);
+    }
+
+    #ch-menu:checked + #hamburger span:nth-child(2){
+        opacity:0;
+    }
+
+    #ch-menu:checked + #hamburger span:nth-child(3){
+        transform:translateY(-0.75rem) rotate(-45deg);
+    }
+
+    #ch-menu:focus-visible + #hamburger{
+        outline:0.15rem solid var(--caramel);
+    }
+
+    nav{
+        margin-top:0;
+    }
+
+    nav ul{
+        display:none;
+    }
+
+    #ch-menu:checked ~ nav ul{
+        display:flex;
+        flex-direction:column;
+        flex-wrap:nowrap;
+        gap:0;
+    }
+
+    nav ul ul{
+        position:static;
+        min-width:0;
+        padding:0;
+        text-align:center;
+        background:none;
+        border:0;
+        box-shadow:none;
+    }
+
+    nav li:has(> ul) > a::after{
+        content:"";
+    }
+}
