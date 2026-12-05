@@ -7,6 +7,12 @@
     <meta name="description" content="Infuzia Lentă este o prăjitorie de cafea de specialitate din București, cu magazin online: cafea boabe proaspăt prăjită, plicuri drip bag, echipamente de preparare, evenimente și degustări.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Infuzia Lentă - prăjitorie de cafea de specialitate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&amp;family=Source+Sans+3:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="resurse/css/reset.css">
+    <link rel="stylesheet" href="resurse/css/stil.css">
     <link rel="apple-touch-icon" sizes="180x180" href="resurse/ico/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="resurse/ico/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="resurse/ico/favicon-16x16.png">
@@ -17,7 +23,7 @@
 </head>
 <body>
     <header id="sus">
-        <h1>Infuzia Lentă</h1>
+        <h1><i class="fa-solid fa-mug-hot" aria-hidden="true"></i> Infuzia Lentă</h1>
         <p>Cafea de specialitate, prăjită pe îndelete</p>
         <!-- celelalte pagini vin mai tarziu, deocamdata # -->
         <nav>
@@ -42,7 +48,7 @@
     <main>
         <section id="prezentare">
             <hgroup>
-                <h2>Prăjitorie cafea de specialitate</h2>
+                <h2><i class="fa-solid fa-fire fa-beat" aria-hidden="true"></i> Prăjitorie cafea de specialitate</h2>
                 <p>Cafea proaspăt prăjită, în loturi mici, la București</p>
             </hgroup>
             <p>Infuzia Lentă este o <b>prăjitorie cafea de specialitate</b> cu magazin online. Prăjim <em>doar</em> în loturi mici, iar pe fiecare pungă scriem data prăjirii. Așa ajunge la tine <b>cafea proaspăt prăjită</b>, nu una care a stat luni de zile pe raft.</p>
@@ -79,7 +85,7 @@
                 (250 g de apă la 15 g de cafea).
             </p>
             <p>Pentru preparare acasă avem și echipamente: infuzoare, râșnițe, filtre de hârtie. Apasă pe poză ca să o vezi mai mare.</p>
-            <a href="resurse/imagini/echipamente-mare.jpg"><img src="resurse/imagini/echipamente-mica.jpg" alt="Infuzor V60, râșniță manuală și boabe de cafea" width="360" height="240"></a>
+            <a href="resurse/imagini/echipamente-mare.jpg"><img class="poza-mica" src="resurse/imagini/echipamente-mica.jpg" alt="Infuzor V60, râșniță manuală și boabe de cafea" width="360" height="240"></a>
             <p>Despre cafeaua de specialitate poți citi și pe site-ul <a href="https://sca.coffee/" target="_blank" rel="noopener">Specialty Coffee Association</a>.</p>
             <p>Metodele de preparare sunt explicate aici: <a href="https://ro.wikipedia.org/wiki/Cafea#Metode_de_preparare">https://ro.wikipedia.org/<wbr>wiki/<wbr>Cafea#Metode_de_preparare</a></p>
             <p>Dacă vrei să înveți mai mult, citește <cite>The World Atlas of Coffee</cite>.</p>
@@ -140,68 +146,69 @@
             </section>
             <section>
                 <h3>Cele mai cerute cafele din noiembrie</h3>
-                <!-- tabel -->
-                <table>
-                    <caption>Top vânzări, noiembrie 2026 (prețuri pentru 250 g)</caption>
-                    <thead>
-                        <tr>
-                            <th>Loc</th>
-                            <th>Cafea</th>
-                            <th>Origine</th>
-                            <th>Prăjire</th>
-                            <th>Preț</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>1</td>
-                            <td>Etiopia Guji Hambela</td>
-                            <td>Etiopia</td>
-                            <td>deschisă</td>
-                            <td>68 lei</td>
-                        </tr>
-                        <tr>
-                            <td>2</td>
-                            <td>Columbia Huila El Tiple</td>
-                            <td rowspan="2">Columbia</td>
-                            <td>medie</td>
-                            <td>58 lei</td>
-                        </tr>
-                        <tr>
-                            <td>3</td>
-                            <td>Columbia Decaf Sugarcane</td>
-                            <td>medie</td>
-                            <td>69 lei</td>
-                        </tr>
-                        <tr>
-                            <td>4</td>
-                            <td>Brazilia Cerrado Doce</td>
-                            <td>Brazilia</td>
-                            <td>medie-închisă</td>
-                            <td>52 lei</td>
-                        </tr>
-                        <tr>
-                            <td>5</td>
-                            <td>Kenya Nyeri Hill</td>
-                            <td>Kenya</td>
-                            <td>deschisă</td>
-                            <td>72 lei</td>
-                        </tr>
-                        <tr>
-                            <td>6</td>
-                            <td>Blendul casei Îndelete</td>
-                            <td>amestec</td>
-                            <td>medie</td>
-                            <td>49 lei</td>
-                        </tr>
-                    </tbody>
-                    <tfoot>
-                        <tr>
-                            <td colspan="4">Prețul mediu al celor 6 cafele</td>
-                            <td>61,33 lei</td>
-                        </tr>
-                    </tfoot>
-                </table>
+                <div class="tabel-scroll">
+                    <table>
+                        <caption>Top vânzări, noiembrie 2026 (prețuri pentru 250 g)</caption>
+                        <thead>
+                            <tr>
+                                <th>Loc</th>
+                                <th>Cafea</th>
+                                <th>Origine</th>
+                                <th>Prăjire</th>
+                                <th>Preț</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Etiopia Guji Hambela</td>
+                                <td>Etiopia</td>
+                                <td>deschisă</td>
+                                <td>68 lei</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Columbia Huila El Tiple</td>
+                                <td rowspan="2">Columbia</td>
+                                <td>medie</td>
+                                <td>58 lei</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Columbia Decaf Sugarcane</td>
+                                <td>medie</td>
+                                <td>69 lei</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>Brazilia Cerrado Doce</td>
+                                <td>Brazilia</td>
+                                <td>medie-închisă</td>
+                                <td>52 lei</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>Kenya Nyeri Hill</td>
+                                <td>Kenya</td>
+                                <td>deschisă</td>
+                                <td>72 lei</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>Blendul casei Îndelete</td>
+                                <td>amestec</td>
+                                <td>medie</td>
+                                <td>49 lei</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="4">Prețul mediu al celor 6 cafele</td>
+                                <td>61,33 lei</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
             </section>
         </section>
 
@@ -239,12 +246,14 @@
             <h2>Video și ghid de preparare</h2>
             <p>Trei clipuri despre cum se prepară cafeaua acasă. Alege un link și clipul se schimbă în fereastra de mai jos.</p>
             <!-- linkurile se deschid in iframe -->
-            <div>
-                <a href="https://www.youtube.com/embed/AI4ynXzkSQo" target="ifr-video">V60</a>
-                <a href="https://www.youtube.com/embed/j6VlT_jUVPc" target="ifr-video">AeroPress</a>
-                <a href="https://www.youtube.com/embed/st571DYYTR8" target="ifr-video">French press</a>
+            <div class="container-iframe">
+                <div class="taburi-iframe">
+                    <a href="https://www.youtube.com/embed/AI4ynXzkSQo" target="ifr-video">V60</a>
+                    <a href="https://www.youtube.com/embed/j6VlT_jUVPc" target="ifr-video">AeroPress</a>
+                    <a href="https://www.youtube.com/embed/st571DYYTR8" target="ifr-video">French press</a>
+                </div>
+                <iframe name="ifr-video" width="560" height="315" src="https://www.youtube.com/embed/AI4ynXzkSQo" title="Clip despre prepararea cafelei" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
             </div>
-            <iframe name="ifr-video" width="560" height="315" src="https://www.youtube.com/embed/AI4ynXzkSQo" title="Clip despre prepararea cafelei" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
             <section>
                 <h3>Playlist cu cele trei preparări</h3>
                 <iframe width="560" height="315" src="https://www.youtube.com/embed/AI4ynXzkSQo?playlist=j6VlT_jUVPc,st571DYYTR8&amp;loop=1&amp;controls=1" title="Playlist cu trei metode de preparare" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -269,5 +278,7 @@
         <p><a href="#sus">Înapoi sus</a></p>
         <p><small>&copy; Infuzia Lentă, pagină creată la <time datetime="2026-12-05">5 decembrie 2026</time></small></p>
     </footer>
+
+    <a id="link-top" href="#sus" title="Înapoi sus"><div id="triunghi"></div></a>
 </body>
 </html>
